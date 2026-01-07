@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <form>
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password">
+        <br><br>
+        <p>Select Gender:</p>
+        <input type="radio" name="Gender" value="Male" id="male">
+        <label for="male">Male</label>
+        <input type="radio" name="Gender" value="Female" id="female">
+        <label for="female">Female</label>
+        <input type="radio" name="Gender" value="Other" id="unisex">
+        <label for="unisex">Unisex</label>
+
+      </fieldset>
+      <form>
+        <fieldset>
+          <legend>Select your hobbies:</legend>
+          <label for="movie">Most Favorite Movie</label>
+          <br><br>
+          <input type="checkbox" name="Charlie" id="movie">
+          <label for="movie">Charlie</label>
+          <input type="checkbox" name="Drishyam" id="drishyam">
+          <label for="drishyam">Drishyam</label>
+          <br><br>
+        </fieldset>
+        <button type="submit">Submit</button>
+      </form>
+
+    </form>
+  </body>
+</html>
